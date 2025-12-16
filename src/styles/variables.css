@@ -1,0 +1,9 @@
+:root {
+  --primary: #6d2086;
+  --secondary: #c494ca;
+  --accent: #f4bbe1;
+  --bg-light: #ffffffcc;
+  --bg-gradient: linear-gradient(to bottom, #f3e9f7, #e6d3eb);
+  --text-dark: #333;
+  --danger: #ff4d4d;
+}
